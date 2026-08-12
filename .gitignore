@@ -1,0 +1,35 @@
+# Android/Gradle
+.gradle/
+/build/
+**/build/
+.gradle-cache/
+/local.properties
+/.idea/
+*.iml
+*.hprof
+
+# Kotlin
+*.class
+*.kt~
+*.kts~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains
+.idea/
+*.iml
+out/
+
+# Git metadata
+logs/
+**/.DS_Store
+
+# Generated files
+**/generated/
+**/tmp/
+
+# Secrets
+*.keystore
+*.jks
